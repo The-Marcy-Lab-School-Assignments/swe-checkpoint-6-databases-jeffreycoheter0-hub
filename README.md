@@ -52,35 +52,35 @@ Each query is worth 1 point based on correctness. Half credit (0.5 points) is aw
 
 ### Part 1: SELECT — Basic Reads (3 pts)
 
-- [ ] 1. Select all columns from all users
-- [ ] 2. Select only the title and body from all posts
-- [ ] 3. Select all columns from all posts, ordered by created_at newest to oldest
+- [x] 1. Select all columns from all users
+- [x] 2. Select only the title and body from all posts
+- [x] 3. Select all columns from all posts, ordered by created_at newest to oldest
 
 ### Part 2: WHERE — Filtering Data (2 pts)
 
-- [ ] 4. Select all posts written by user_id = 2
-- [ ] 5. Select all users whose username starts with the letter 'a'
+- [x] 4. Select all posts written by user_id = 2
+- [x] 5. Select all users whose username starts with the letter 'a'
 
 ### Part 3: Aggregates — COUNT, GROUP BY, HAVING (3 pts)
 
-- [ ] 6. Count the total number of posts
-- [ ] 7. Count posts per user; show user_id and post_count
-- [ ] 8. Show only users who have written more than 2 posts
+- [x] 6. Count the total number of posts
+- [x] 7. Count posts per user; show user_id and post_count
+- [x] 8. Show only users who have written more than 2 posts
 
 ### Part 4: JOIN Queries (6 pts)
 
-- [ ] 9. Show each post's title and its author's username using INNER JOIN
-- [ ] 10. Show all users and their post count, including zero-post users, using LEFT JOIN
-- [ ] 11. Show all tag names for the post titled 'Getting Started with SQL'
-- [ ] 12. Show the title and author username of every post tagged 'javascript'
-- [ ] 13. Show each tag name and how many posts use it, ordered by count descending
-- [ ] 14. Show the title of every post that has no tags
+- [x] 9. Show each post's title and its author's username using INNER JOIN
+- [x] 10. Show all users and their post count, including zero-post users, using LEFT JOIN
+- [x] 11. Show all tag names for the post titled 'Getting Started with SQL'
+- [x] 12. Show the title and author username of every post tagged 'javascript'
+- [x] 13. Show each tag name and how many posts use it, ordered by count descending
+- [x] 14. Show the title of every post that has no tags
 
 ### Part 5: INSERT, UPDATE, DELETE — Modifying Data (3 pts)
 
-- [ ] 15. Insert a new user with username 'grace_h' and email 'grace@example.com'
-- [ ] 16. Update the title of post_id = 7 to 'CSS Grid vs Flexbox: A Complete Guide'
-- [ ] 17. Delete the tag with tag_id = 6
+- [x] 15. Insert a new user with username 'grace_h' and email 'grace@example.com'
+- [x] 16. Update the title of post_id = 7 to 'CSS Grid vs Flexbox: A Complete Guide'
+- [x] 17. Delete the tag with tag_id = 6
 
 ---
 
